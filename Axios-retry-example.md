@@ -1,5 +1,13 @@
 [CodeSandBox Demo](https://codesandbox.io/s/cpromise-axios-retry-esr00?file=/src/index.js)
 ````javascript
+Promise.retry(() => cpAxios(url)).then(console.log)
+// or in the context of CPromise async function
+yield Promise.retry(() => cpAxios(url));
+// or in the context of ECMA async function
+await Promise.retry(() => cpAxios(url));
+````
+A more complex example:
+````javascript
 import { CPromise } from "c-promise2";
 import cpAxios from "cp-axios";
 
