@@ -1,2 +1,2 @@
 Examples:
-- [Axios retry request](Axios retry example)
+- [Axios retry example]
