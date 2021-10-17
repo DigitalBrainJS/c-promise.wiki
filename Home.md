@@ -5,7 +5,7 @@
 ![David](https://img.shields.io/david/DigitalBrainJS/c-promise)
 [![Stars](https://badgen.net/github/stars/DigitalBrainJS/c-promise)](https://github.com/DigitalBrainJS/c-promise/stargazers)
 
-##CPromise2
+## CPromise2
 
 This lib provides `CPromise` class - an advanced version of the built-in Promise that supports:
 - deep cancellation **through rejection**. All static methods like `all`/`race`/`allSettled` support cancellation.
@@ -177,7 +177,6 @@ the user canceled the promise immediately after the promise was resolved,
 
 #### Backend
 * [cp-koa](https://www.npmjs.com/package/cp-koa) - a wrapper for [`koa`](https://www.npmjs.com/package/koa), that implements cancellable middlewares/routes to the framework
-
 
 ## License
 
